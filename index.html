@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zain Ul Abideen – CV</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- html2pdf (preferred) + jsPDF fallback -->
+  <!-- html2canvas (explicit) - ensures high-res canvas rendering -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+<button id="mode">🌙</button>
+<div id="cv">
+<header class="card">
+  <img src="images/profile.png" alt="photo" width="120" height="120">
+  <h1>Zain Ul Abideen</h1>
+  <p>Computer Science Student</p>
+  <button onclick="downloadCV()">Download CV</button>
+</header>
+
+<main>
+<section class="card">
+<h2>About Me</h2>
+<p>I am a motivated CS student interested in web development and AI.</p>
+</section>
+
+<section class="card">
+<h2>Education</h2>
+<p>Bachelor in Computer Science (2023–2027)</p>
+</section>
+
+<section class="card">
+<h2>Skills</h2>
+<div class="flex">
+<span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span>
+</div>
+</section>
+
+<section class="card">
+<h2>Projects</h2>
+<ul>
+<li>CV Website</li>
+<li>Vacuum Cleaner AI</li>
+<li>Portfolio Page</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Contact</h2>
+<p>Email: zain@example.com</p>
+
+<form>
+<input placeholder="Name" required>
+<input placeholder="Email" required>
+<textarea placeholder="Message"></textarea>
+<button>Send</button>
+</form>
+</section>
+</main>
+
+<footer>
+© 2026 Zain Ul Abideen
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
